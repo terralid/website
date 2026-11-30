@@ -10,7 +10,16 @@
 <atom:link href="https://www.terralid.org/blog.xml" rel="self" type="application/rss+xml"/>
 <description>This is the news feed of TerraLID, the digital research data infrastructure for lead isotope data in archaeology.</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Fri, 03 Jul 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 17 Nov 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>TerraLID Summer School</title>
+  <dc:creator>Thomas Rose</dc:creator>
+  <link>https://www.terralid.org/posts/20261117_Blogbeitrag_SummerSchool.html</link>
+  <description><![CDATA[ Successful capacity-building and networking event focussed on lead isotopes in archaeometry ]]></description>
+  <guid>https://www.terralid.org/posts/20261117_Blogbeitrag_SummerSchool.html</guid>
+  <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://www.terralid.org/assets/blog/Beitrag_summer_school.jpg" medium="image" type="image/jpeg" height="108" width="144"/>
+</item>
 <item>
   <title>Additional data for the Eastern Mediterranean</title>
   <dc:creator>Thomas Rose</dc:creator>
@@ -170,15 +179,6 @@
   <guid>https://www.terralid.org/posts/20240301_DataPub.html</guid>
   <pubDate>Fri, 01 Mar 2024 00:00:00 GMT</pubDate>
   <media:content url="https://www.terralid.org/assets/blog/Blog_Data2023.png" medium="image" type="image/png" height="72" width="144"/>
-</item>
-<item>
-  <title>Let‘s get the project (really) started!</title>
-  <dc:creator>Thomas Rose</dc:creator>
-  <link>https://www.terralid.org/posts/20240215_KickOff.html</link>
-  <description><![CDATA[ Report from the internal Kick-Off Meeting ]]></description>
-  <guid>https://www.terralid.org/posts/20240215_KickOff.html</guid>
-  <pubDate>Thu, 15 Feb 2024 00:00:00 GMT</pubDate>
-  <media:content url="https://www.terralid.org/assets/blog/Wikimedia_workshop_CC0.jpg" medium="image" type="image/jpeg" height="100" width="144"/>
 </item>
 </channel>
 </rss>
