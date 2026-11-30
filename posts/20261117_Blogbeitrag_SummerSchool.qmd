@@ -1,0 +1,15 @@
+---
+title: "TerraLID Summer School"
+
+author: 
+  - name: Thomas Rose
+    orcid: 0000-0002-8186-3566
+date: "2026-11-17"
+description: "Successful capacity-building and networking event focussed on lead isotopes in archaeometry"
+image: "../assets/blog/Beitrag_summer_school.jpg"
+
+---
+
+From October 5th to 9th, 2026, the TerraLID team hosted 23 participants at the Deutsches Bergbau-Museum Bochum, Germany. Participants came from 15 international countries. The participation was free of charge, and 8 participants were granted 500 € each to support their travel and accommodation expenses. The participants received three days of training from international leading lead isotope experts (G. Artioli, Univ. Padua; S. Klein, Deutsches Bergbau-Museum Bochum) on all aspects of the lead isotope method and an introduction to recent developments in data management (Material provided by M. Lorenz and K. Elger, GFZ Potsdam). Day 4 started with short introductions by team members of TerraLID (K.J. Westner, H. Wiethoff, J. Joshi, P. Mund, M. Abagna, M. Kottmann) on the TerraLID application, the metadata schema, controlled vocabularies, and the ASTR R package. The rest of the day was dedicated to work in small groups on lead isotope data of case studies in dialogue with the experts. Participants were invited to bring and work on their own data, but the organisers also prepared exemplary datasets for the case studies.
+
+![](../assets/blog/Beitrag_summer_school.jpg)
